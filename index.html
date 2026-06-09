@@ -1,12 +1,222 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="Portfolio website of Mokshada Magar, aspiring AI engineer, diploma student, and web developer.">
+    <title>Mokshada Magar | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <p>Welcome!!</p>
-    <p>Thanks!!!</p>
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <canvas id="particles" aria-hidden="true"></canvas>
+
+    <header class="site-header" id="top">
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="logo" href="#home">MM</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark and light mode">Dark</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero section" id="home">
+            <div class="hero-content reveal">
+                <p class="eyebrow">Diploma Student &bull; Web Developer &bull; AI Learner</p>
+                <h1>Mokshada Magar</h1>
+                <h2><span id="typingText"></span><span class="cursor">|</span></h2>
+                <p class="hero-copy">
+                    Passionate about web development, artificial intelligence, and building practical software that helps students learn, grow, and prepare for the tech industry.
+                </p>
+                <div class="hero-actions">
+                    <a class="btn primary" href="#" download>Download Resume</a>
+                    <a class="btn secondary" href="#contact">Contact Me</a>
+                </div>
+            </div>
+            <div class="profile-panel reveal">
+                <div class="profile-image">
+                    <img src="mokshda.jpeg" alt="Portrait of Mokshada Magar">
+                </div>
+                <div class="status-card">
+                    <strong>Currently Learning</strong>
+                    <span>AI, ML basics, and full-stack web skills</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats section reveal" aria-label="Portfolio statistics">
+            <div class="stat-card">
+                <strong class="counter" data-target="8">0</strong>
+                <span>Core Skills</span>
+            </div>
+            <div class="stat-card">
+                <strong class="counter" data-target="3">0</strong>
+                <span>Projects</span>
+            </div>
+            <div class="stat-card">
+                <strong class="counter" data-target="2">0</strong>
+                <span>Diploma Year</span>
+            </div>
+            <div class="stat-card">
+                <strong class="counter" data-target="3">0</strong>
+                <span>Certificates</span>
+            </div>
+        </section>
+
+        <section class="about section" id="about">
+            <div class="section-heading reveal">
+                <p class="eyebrow">About Me</p>
+                <h2>Building a strong foundation for a career in technology.</h2>
+            </div>
+            <div class="about-grid">
+                <article class="glass-card reveal">
+                    <h3>Professional Introduction</h3>
+                    <p>
+                        I am Mokshada Magar, a Diploma student currently pursuing my 2nd year at Government Polytechnic Hingoli. I enjoy creating user-friendly websites, learning programming fundamentals, and exploring how artificial intelligence can solve real problems.
+                    </p>
+                </article>
+                <article class="glass-card reveal">
+                    <h3>Education</h3>
+                    <p>
+                        My diploma journey is helping me build discipline, technical confidence, and a deeper understanding of software development concepts through practical learning.
+                    </p>
+                </article>
+                <article class="glass-card reveal">
+                    <h3>Career Goals</h3>
+                    <p>
+                        My goal is to build a successful career in the tech industry, keep improving my skills, and contribute to meaningful AI and software projects.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="skills section" id="skills">
+            <div class="section-heading reveal">
+                <p class="eyebrow">Skills</p>
+                <h2>Technologies I am learning and practicing.</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card reveal" data-percent="88"><span>HTML</span><div class="bar"><i></i></div><small>88%</small></div>
+                <div class="skill-card reveal" data-percent="84"><span>CSS</span><div class="bar"><i></i></div><small>84%</small></div>
+                <div class="skill-card reveal" data-percent="76"><span>JavaScript</span><div class="bar"><i></i></div><small>76%</small></div>
+                <div class="skill-card reveal" data-percent="78"><span>Python</span><div class="bar"><i></i></div><small>78%</small></div>
+                <div class="skill-card reveal" data-percent="72"><span>C Programming</span><div class="bar"><i></i></div><small>72%</small></div>
+                <div class="skill-card reveal" data-percent="68"><span>C++</span><div class="bar"><i></i></div><small>68%</small></div>
+                <div class="skill-card reveal" data-percent="70"><span>Git & GitHub</span><div class="bar"><i></i></div><small>70%</small></div>
+                <div class="skill-card reveal" data-percent="62"><span>AI & ML Basics</span><div class="bar"><i></i></div><small>62%</small></div>
+            </div>
+        </section>
+
+        <section class="projects section" id="projects">
+            <div class="section-heading reveal">
+                <p class="eyebrow">Projects</p>
+                <h2>Practical ideas turned into portfolio-ready work.</h2>
+            </div>
+            <div class="projects-grid">
+                <article class="project-card reveal">
+                    <div class="project-image">AI</div>
+                    <div class="project-body">
+                        <h3>AI Interview Practice Platform</h3>
+                        <p>An AI-powered platform that helps students practice interview questions and improve communication skills.</p>
+                        <div class="project-actions">
+                            <a href="#" class="btn small">GitHub</a>
+                            <a href="#" class="btn small ghost">Live Demo</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-image">Swap</div>
+                    <div class="project-body">
+                        <h3>Student Skill Swap Hub</h3>
+                        <p>A platform where students can exchange knowledge and learn useful skills from each other.</p>
+                        <div class="project-actions">
+                            <a href="#" class="btn small">GitHub</a>
+                            <a href="#" class="btn small ghost">Live Demo</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-image">Web</div>
+                    <div class="project-body">
+                        <h3>Portfolio Website</h3>
+                        <p>A personal portfolio showcasing skills, projects, certifications, education, and achievements.</p>
+                        <div class="project-actions">
+                            <a href="#" class="btn small">GitHub</a>
+                            <a href="#" class="btn small ghost">Live Demo</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="education section" id="education">
+            <div class="section-heading reveal">
+                <p class="eyebrow">Education</p>
+                <h2>Academic timeline and certifications.</h2>
+            </div>
+            <div class="timeline reveal">
+                <div class="timeline-item">
+                    <span class="timeline-dot"></span>
+                    <div class="glass-card">
+                        <h3>Government Polytechnic Hingoli</h3>
+                        <p>Diploma Engineering • 2nd Year</p>
+                        <small>Currently pursuing</small>
+                    </div>
+                </div>
+            </div>
+            <div class="certifications" id="certifications">
+                <article class="cert-card reveal"><h3>C Programming Certificate</h3><p>Programming fundamentals and problem solving.</p></article>
+                <article class="cert-card reveal"><h3>Python Certificate</h3><p>Python basics, logic building, and scripting.</p></article>
+                <article class="cert-card reveal"><h3>Future AI Certifications</h3><p>Planned learning in artificial intelligence and machine learning.</p></article>
+            </div>
+        </section>
+
+        <section class="contact section" id="contact">
+            <div class="section-heading reveal">
+                <p class="eyebrow">Contact</p>
+                <h2>Let us connect and build something meaningful.</h2>
+            </div>
+            <div class="contact-grid">
+                <form class="contact-form glass-card reveal" id="contactForm" novalidate>
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your name" required>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Write your message" required></textarea>
+                    <p class="form-status" id="formStatus" aria-live="polite"></p>
+                    <button class="btn primary" type="submit">Send Message</button>
+                </form>
+                <div class="social-panel reveal">
+                    <a href="#" aria-label="LinkedIn profile">LinkedIn</a>
+                    <a href="#" aria-label="GitHub profile">GitHub</a>
+                    <a href="#" aria-label="Instagram profile">Instagram</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Copyright &copy; 2026 Mokshada Magar. All rights reserved.</p>
+        <a class="back-top" href="#top" aria-label="Back to top">&uarr;</a>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
+
+
